@@ -1,7 +1,7 @@
 # Vestrionis ? Press & Media Index (12 languages)
 
 Independent index of published Vestrionis press and media articles.
-Live page: https://vestrionis.github.io/press/
+Live page: https://telegra.ph/Vestrionis--Press--Media-Index-12-languages-12-30
 
 ## English (en)
 - [Proof Over Promises: How Vestrionis Turns Fixed-Term Deposits Into Soulbound Receipts](https://telegra.ph/Proof-Over-Promises-How-Vestrionis-Turns-Fixed-Term-Deposits-Into-Soulbound-Receipts-12-29) ? Telegraph (canonical)
